@@ -1,0 +1,15 @@
+{
+  "name": "programacion-practica-seo",
+  "version": "1.0.0",
+  "description": "Herramienta CLI para prácticas de programación SEO",
+  "main": "index.js",
+  "bin": {
+    "seo-cli": "./index.js"
+  },
+  "scripts": {
+    "start": "node index.js",
+    "test": "node test.js"
+  },
+  "keywords": ["seo", "cli"],
+  "license": "MIT"
+}
